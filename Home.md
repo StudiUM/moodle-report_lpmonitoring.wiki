@@ -123,25 +123,23 @@ This block gives us details about the final rating (rating in learning plan) :
 *   The rated scale value (if rated)
 *   A button to rate the competency if the user has the permission
 
-![Competency final rating](@@PLUGINFILE@@/report_lpmonitoringlearningcompetencyfinalrating.PNG)
+<img alt="image" src="https://github.com/user-attachments/assets/9535ec59-868c-4da2-ae4f-616a152e903a" />
 
 # Statistics for learning plans
 
 This page provides statistics for learning plans. It groups statistics by competency for a given template. For each competency we display the total users in template and number of users by scale value. To get this page, go on `Reports / - Statistics for learning plans`
 
-![Stats page](https://moodle.org/pluginfile.php/50/local_plugins/plugin_screenshots/1730/report_lpmonitoringstatistics.PNG)
+<img alt="image" src="https://github.com/user-attachments/assets/6b48b485-b7a8-4784-8f6c-558667af2406" />
 
 **Total users**
 
 Clicking on the "Total users" number triggers a popup with the list of all the users related to this competency. It shows if each user has been rated.
 
-![Stats nb users](https://moodle.org/pluginfile.php/50/local_plugins/plugin_screenshots/1730/report_lpmonitoringstatstotalusers.PNG)
+<img alt="image" src="https://github.com/user-attachments/assets/9b0bb834-12cc-4ba2-9eaa-1fb33eea6a7c" />
 
 **Number of users by scale value**
 
 It displays the number of users rated with a given scale value for the competency.
-
-![Stats user by scalevalue](https://moodle.org/pluginfile.php/50/local_plugins/plugin_screenshots/1730/report_lpmonitoringlearningcourselistbyscalevalue.PNG)
 
 # Monitoring of learning plans for users (students)
 
