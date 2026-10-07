@@ -72,6 +72,7 @@ We can choose a particular student by typing his name in the user picker field i
 ## Learning plan detail
 
 The details of the learning plan is divided into three blocks:
+<img alt="user_selection" src="https://github.com/user-attachments/assets/48fd3a99-f669-405b-aa71-49cef5089dd0" />
 
 ### 1.User navigation
 
@@ -81,7 +82,7 @@ This block contain the following informations:
 *   The user full name and a profile picture: link to the user profile page
 *   The navigation between users that belong to the selected template.
 
-<img alt="user_selection" src="https://github.com/user-attachments/assets/48fd3a99-f669-405b-aa71-49cef5089dd0" />
+<img alt="image" src="https://github.com/user-attachments/assets/98f65591-2340-4eb4-ade1-e22dcfea5f00" />
 
 ### 2.Learning plan competencies informations
 
@@ -91,7 +92,7 @@ This block displays the following informations:
 *   The number competencies that are rated not proficient
 *   The number of competencies that are not rated
 
-![Learning plan competencies informations](@@PLUGINFILE@@/report_lpmonitoringplancompetenciesinfo.PNG)
+<img alt="image" src="https://github.com/user-attachments/assets/485e03af-08db-427d-99ae-04c6a7eb2e69" />
 
 ### 3.List competencies details
 
@@ -106,8 +107,7 @@ It display the number of courses linked to the competency and wherein the user i
 <img alt="rating_2" src="https://github.com/user-attachments/assets/165e6375-1bb6-4fe6-8022-ce745faca9a7" />
 
 Also, this block displays the number of evidences of prior learning. You can have more details on the list of evidences by clicking on this number
-
-![Evidence of prior learning](@@PLUGINFILE@@/report_lpmonitoringplancompetencypopupevidence.PNG)
+<img alt="rating" src="https://github.com/user-attachments/assets/78e3bef8-baa6-47a5-8cf3-a272c08b9fae" />
 
 **Rating**
 
