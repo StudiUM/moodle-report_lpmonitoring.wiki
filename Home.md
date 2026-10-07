@@ -1,1 +1,226 @@
-Welcome to the report_lpmonitoring wiki!
+# Introduction
+============
+
+The main goal of this plugin is to facilitate the work of learning plan managers. It provides an overview of user learning plan, without leaving the page to get information related to this learning plan (such as rating in courses, user evidence, etc.) It also offers statistics by learning plans and competencies. For learning plan templates with a very large number of learning plans (generated from cohorts), this plugin is the best solution, with its advanced filters, it allows you to filter the learning plans by several criterias.
+
+# Plugin configuration
+====================
+
+## Role and permissions
+--------------------
+
+This plugin can be used in system or category context. The user using this plugin in the category must have these permissions:
+
+*   moodle/competency:competencyview
+*   moodle/competency:coursecompetencyview
+*   moodle/competency:usercompetencyview
+*   moodle/competency:competencygrade
+*   moodle/competency:planview
+*   moodle/competency:planmanage
+*   moodle/competency:templateview
+
+Note that planview is always set in user context level. Thus, we must assign a user to a cohort using `Site administration/Users/Permissions/Assign user roles to cohort` so he will have the "moodle/competency:planview" of every member of that specific cohort (must wait for the next cron execution to take effect).
+
+## Color configuration
+-------------------
+
+To fully benefit from the reports, a color must be associated to each value of the scale. To set the scale values colors, you must have "moodle/competency:competencymanage" permission. Here are the steps :
+
+*   Go on "Home / - Site administration / - Competencies / - Competencies scale colors"
+*   Choose a framework competency
+*   Choose a scale from framework competency
+*   Set the colors values using the ColorPicker
+*   Save the changes
+
+<img alt="scale_color" src="https://github.com/user-attachments/assets/7ae47014-18e7-4379-858f-ecdedfe5fd46" />
+
+That's it, now the colors are set and ready to be used in the reports pages.
+
+# Monitoring of learning plans page
+=================================
+
+In a category context or system context go on `Reports / - Monitoring of learning plans`
+
+## Filter
+------
+
+Filtering helps us find a user's learning plan. Here are the steps:
+
+### By learning plan template
+
+From a learning plan template, we can filter learning plans.
+
+*   Select a template
+*   From "Student using this template", select a user
+*   click on "Apply"
+
+You will see the learning plan of the student selected, and you can navigate between learning plan based on that template. If there is no student selected, the first student from the template will be displayed.
+
+<img alt="image" src="https://github.com/user-attachments/assets/167de8d1-5f9b-4cd3-ad57-b19150648271" />
+
+By clicking on "show more...", you can have more options to filter learning plans by scales values.
+
+There are two options for using scales values filter
+
+*   Filtering learning plans by scale values from competencies rated at course level
+*   Filtering learning plans by scales values from competencies rated in the plan (Final rating)
+
+When filtering by scales values, the number of rating in the student list will be displayed:
+
+![Filter rating number](https://moodle.org/pluginfile.php/50/local_plugins/plugin_screenshots/1730/report_lpmonitoringscalesvaluesfilternbrating.png)
+
+### By user
+
+We can choose a particular student by typing his name in the user picker field in order to retrieve his learning plans
+
+![Filter by student](https://moodle.org/pluginfile.php/50/local_plugins/plugin_screenshots/1730/report_lpmonitoring_filterbystudent.png)
+
+## Learning plan detail
+--------------------
+
+The details of the learning plan is divided into three blocks:
+
+![Global view of the learning plan](@@PLUGINFILE@@/report_lpmonitoringlearningplanglobal.PNG?time=1675259390701)
+
+### 1.User navigation
+
+This block contain the following informations:
+
+*   The learning plan name: link to the learning plan page
+*   The user full name and a profile picture: link to the user profile page
+*   The navigation between users that belong to the selected template.
+
+![User navigation](@@PLUGINFILE@@/report_lpmonitoringusernavigation.PNG?time=1675259431153)
+
+### 2.Learning plan competencies informations
+
+This block displays the following informations:
+
+*   The plan's status and the number of competencies that are rated proficient on the total number of competencies of the plan
+*   The number competencies that are rated not proficient
+*   The number of competencies that are not rated
+
+![Learning plan competencies informations](@@PLUGINFILE@@/report_lpmonitoringplancompetenciesinfo.PNG)
+
+### 3.List competencies details
+
+This part has three blocks
+
+![Details for a competency with three blocks of information](@@PLUGINFILE@@/report_lpmonitoringplancompetencydetail.PNG)
+
+**Total number of rating**
+
+It display the number of courses linked to the competency and wherein the user is enrolled. Clicking on the number will trigger a popup containing the list of courses linked to the competency and if the competency was rated in this course or not.
+
+![Popup total number courses](@@PLUGINFILE@@/report_lpmonitoringplancompetencynbtotalcourse.PNG)
+
+Also, this block displays the number of evidences of prior learning. You can have more details on the list of evidences by clicking on this number
+
+![Evidence of prior learning](@@PLUGINFILE@@/report_lpmonitoringplancompetencypopupevidence.PNG)
+
+**Rating**
+
+This block displays the number of rated courses by scale value. Clicking on this number triggers a popup that displays the course name, comments left by the teacher and the final course grade.
+
+![Rated courses by scale value](https://moodle.org/pluginfile.php/50/local_plugins/plugin_screenshots/1730/report_lpmonitoringcourselistbyscalevalue.PNG)
+
+**Final rating**
+
+This block gives us details about the final rating (rating in learning plan) :
+
+*   If the competency is proficient, not proficient or not rated
+*   The rated scale value (if rated)
+*   A button to rate the competency if the user has the permission
+
+![Competency final rating](@@PLUGINFILE@@/report_lpmonitoringlearningcompetencyfinalrating.PNG)
+
+Statistics for learning plans
+=============================
+
+This page provides statistics for learning plans. It groups statistics by competency for a given template. For each competency we display the total users in template and number of users by scale value. To get this page, go on `Reports / - Statistics for learning plans`
+
+![Stats page](https://moodle.org/pluginfile.php/50/local_plugins/plugin_screenshots/1730/report_lpmonitoringstatistics.PNG)
+
+**Total users**
+
+Clicking on the "Total users" number triggers a popup with the list of all the users related to this competency. It shows if each user has been rated.
+
+![Stats nb users](https://moodle.org/pluginfile.php/50/local_plugins/plugin_screenshots/1730/report_lpmonitoringstatstotalusers.PNG)
+
+**Number of users by scale value**
+
+It displays the number of users rated with a given scale value for the competency.
+
+![Stats user by scalevalue](https://moodle.org/pluginfile.php/50/local_plugins/plugin_screenshots/1730/report_lpmonitoringlearningcourselistbyscalevalue.PNG)
+
+Monitoring of learning plans for users (students)
+=================================================
+
+This page gives the user the ability to keep track of his learning plans with all the details mentioned above. To get this page go to the user profile page and click on Monitoring of learning plans in the reports block.
+
+![Reports in the profile of a user](@@PLUGINFILE@@/report_lpmonitoringprofilepage.PNG)
+
+To display the report, the user must select a learning plan and click on "Apply"
+
+![Student view of the Monitoring of learning plans report](@@PLUGINFILE@@/report_lpmonitoringstudentdetail.PNG)
+
+New features for lpmonitoring v1.3
+==================================
+
+### Allow tagging of learning plans
+
+*   Manages tags for learning plans
+*   Filter by tag
+
+![](@@PLUGINFILE@@/new-feature-tag.PNG)
+
+![](@@PLUGINFILE@@/tags-manager.PNG)
+
+![](@@PLUGINFILE@@/filter-tag.PNG)
+
+### Manage comments directly in the report page
+
+The block comment in the learning plan page (core) is now available in the report page, and we can filter by users having at least one comment.
+
+![](@@PLUGINFILE@@/new-fetature-comment.PNG)
+
+![](@@PLUGINFILE@@/comments.PNG)
+
+![](@@PLUGINFILE@@/filter-comment.PNG)
+
+### User list navigation
+
+A collapsible block was added, containing the resulting user list from search and filters, so we can easily navigate between users. That way, we are not limited to the next/previous buttons of the main learning plan bar.
+
+![](@@PLUGINFILE@@/new-feature.PNG)
+
+### Resetting competencies of a learning plan
+
+We can reset all competencies of a learning plan: this will reset the value of rating but the evidences will be kept.
+
+We can also make a reset on single competency.
+
+![](@@PLUGINFILE@@/reset.PNG)
+
+![](@@PLUGINFILE@@/reset-popup.PNG)
+
+### Bulk rating in competencies for all users learning plans of learning plan template
+
+This feature allows to rate competencies for all users learning plan of learning plan template.A scale value can be chosen for each competency. Note that rated students won't be impacted : to force ratings, tick "Force rating of users already rated" option. The ratings will take effect in the next passage of the CRON.
+
+![](@@PLUGINFILE@@/bulk.PNG)
+
+### Report tab
+
+It shows ratings in courses in a table display, that can be filtered by competency, course name or/and scale value.
+
+![](@@PLUGINFILE@@/report.PNG)
+
+New features for lpmonitoring v1.4
+==================================
+
+### Summary tab
+
+It shows ratings in courses in a summarized table display for scale values, where competencies are grouped by parent competency,
+
+![Summary tab example](@@PLUGINFILE@@/report_lpmonitoring_summarytab.png?time=1675260027864)
