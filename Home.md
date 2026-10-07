@@ -1,10 +1,8 @@
 # Introduction
-============
 
 The main goal of this plugin is to facilitate the work of learning plan managers. It provides an overview of user learning plan, without leaving the page to get information related to this learning plan (such as rating in courses, user evidence, etc.) It also offers statistics by learning plans and competencies. For learning plan templates with a very large number of learning plans (generated from cohorts), this plugin is the best solution, with its advanced filters, it allows you to filter the learning plans by several criterias.
 
 # Plugin configuration
-====================
 
 ## Role and permissions
 --------------------
@@ -37,7 +35,6 @@ To fully benefit from the reports, a color must be associated to each value of t
 That's it, now the colors are set and ready to be used in the reports pages.
 
 # Monitoring of learning plans page
-=================================
 
 In a category context or system context go on `Reports / - Monitoring of learning plans`
 
@@ -56,7 +53,7 @@ From a learning plan template, we can filter learning plans.
 
 You will see the learning plan of the student selected, and you can navigate between learning plan based on that template. If there is no student selected, the first student from the template will be displayed.
 
-<img alt="image" src="https://github.com/user-attachments/assets/167de8d1-5f9b-4cd3-ad57-b19150648271" />
+<img alt="student_using_template" src="https://github.com/user-attachments/assets/30a99b66-b56c-4776-b294-42721b8fd9eb" />
 
 By clicking on "show more...", you can have more options to filter learning plans by scales values.
 
@@ -67,13 +64,13 @@ There are two options for using scales values filter
 
 When filtering by scales values, the number of rating in the student list will be displayed:
 
-![Filter rating number](https://moodle.org/pluginfile.php/50/local_plugins/plugin_screenshots/1730/report_lpmonitoringscalesvaluesfilternbrating.png)
+<img alt="more_filter" src="https://github.com/user-attachments/assets/24f86c26-af7d-41b1-8636-42b8a4a4cc6f" />
 
 ### By user
 
 We can choose a particular student by typing his name in the user picker field in order to retrieve his learning plans
 
-![Filter by student](https://moodle.org/pluginfile.php/50/local_plugins/plugin_screenshots/1730/report_lpmonitoring_filterbystudent.png)
+<img alt="filter_by_student" src="https://github.com/user-attachments/assets/98e0e57e-80af-4b93-b461-ba45c53fae2b" />
 
 ## Learning plan detail
 --------------------
@@ -134,8 +131,7 @@ This block gives us details about the final rating (rating in learning plan) :
 
 ![Competency final rating](@@PLUGINFILE@@/report_lpmonitoringlearningcompetencyfinalrating.PNG)
 
-Statistics for learning plans
-=============================
+# Statistics for learning plans
 
 This page provides statistics for learning plans. It groups statistics by competency for a given template. For each competency we display the total users in template and number of users by scale value. To get this page, go on `Reports / - Statistics for learning plans`
 
@@ -153,8 +149,7 @@ It displays the number of users rated with a given scale value for the competenc
 
 ![Stats user by scalevalue](https://moodle.org/pluginfile.php/50/local_plugins/plugin_screenshots/1730/report_lpmonitoringlearningcourselistbyscalevalue.PNG)
 
-Monitoring of learning plans for users (students)
-=================================================
+# Monitoring of learning plans for users (students)
 
 This page gives the user the ability to keep track of his learning plans with all the details mentioned above. To get this page go to the user profile page and click on Monitoring of learning plans in the reports block.
 
@@ -164,8 +159,7 @@ To display the report, the user must select a learning plan and click on "Apply"
 
 ![Student view of the Monitoring of learning plans report](@@PLUGINFILE@@/report_lpmonitoringstudentdetail.PNG)
 
-New features for lpmonitoring v1.3
-==================================
+# New features for lpmonitoring v1.3
 
 ### Allow tagging of learning plans
 
@@ -216,8 +210,7 @@ It shows ratings in courses in a table display, that can be filtered by competen
 
 ![](@@PLUGINFILE@@/report.PNG)
 
-New features for lpmonitoring v1.4
-==================================
+# New features for lpmonitoring v1.4
 
 ### Summary tab
 
