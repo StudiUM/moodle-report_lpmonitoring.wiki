@@ -73,8 +73,6 @@ We can choose a particular student by typing his name in the user picker field i
 
 The details of the learning plan is divided into three blocks:
 
-<img alt="filter_by_student" src="https://github.com/user-attachments/assets/b9f591db-84ce-40df-8930-b9791d6ed3db" />
-
 ### 1.User navigation
 
 This block contain the following informations:
