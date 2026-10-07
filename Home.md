@@ -149,11 +149,11 @@ It displays the number of users rated with a given scale value for the competenc
 
 This page gives the user the ability to keep track of his learning plans with all the details mentioned above. To get this page go to the user profile page and click on Monitoring of learning plans in the reports block.
 
-![Reports in the profile of a user](@@PLUGINFILE@@/report_lpmonitoringprofilepage.PNG)
+<img alt="image" src="https://github.com/user-attachments/assets/37be8503-cc86-4448-9a14-630f581814d7" />
 
 To display the report, the user must select a learning plan and click on "Apply"
 
-![Student view of the Monitoring of learning plans report](@@PLUGINFILE@@/report_lpmonitoringstudentdetail.PNG)
+<img alt="image" src="https://github.com/user-attachments/assets/cac31ddc-c186-43d8-bdad-18a1eedee019" />
 
 # New features for lpmonitoring v1.3
 
@@ -172,11 +172,8 @@ To display the report, the user must select a learning plan and click on "Apply"
 
 The block comment in the learning plan page (core) is now available in the report page, and we can filter by users having at least one comment.
 
-![](@@PLUGINFILE@@/new-fetature-comment.PNG)
-
-![](@@PLUGINFILE@@/comments.PNG)
-
-![](@@PLUGINFILE@@/filter-comment.PNG)
+<img alt="image" src="https://github.com/user-attachments/assets/762aa8e8-92c8-48f3-83d2-4613f6c7ada0" />
+<img alt="image" src="https://github.com/user-attachments/assets/3090ee10-6ac6-4080-bf04-350643108fff" />
 
 ### User list navigation
 
