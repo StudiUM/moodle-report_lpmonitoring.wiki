@@ -182,17 +182,15 @@ The block comment in the learning plan page (core) is now available in the repor
 
 A collapsible block was added, containing the resulting user list from search and filters, so we can easily navigate between users. That way, we are not limited to the next/previous buttons of the main learning plan bar.
 
-![](@@PLUGINFILE@@/new-feature.PNG)
+<img alt="image" src="https://github.com/user-attachments/assets/decdb49b-6f53-4f22-a13b-0d20a23f5083" />
 
 ### Resetting competencies of a learning plan
 
 We can reset all competencies of a learning plan: this will reset the value of rating but the evidences will be kept.
 
 We can also make a reset on single competency.
-
-![](@@PLUGINFILE@@/reset.PNG)
-
-![](@@PLUGINFILE@@/reset-popup.PNG)
+<img alt="image" src="https://github.com/user-attachments/assets/3dbbb590-7d28-47c5-ba3e-97e879b6d2d8" />
+<img alt="image" src="https://github.com/user-attachments/assets/49395f3b-6b10-400d-aa95-d85290233276" />
 
 ### Bulk rating in competencies for all users learning plans of learning plan template
 
@@ -204,7 +202,7 @@ This feature allows to rate competencies for all users learning plan of learning
 
 It shows ratings in courses in a table display, that can be filtered by competency, course name or/and scale value.
 
-![](@@PLUGINFILE@@/report.PNG)
+<img alt="image" src="https://github.com/user-attachments/assets/bd6039d6-6bfa-4d73-907c-907540601549" />
 
 # New features for lpmonitoring v1.4
 
@@ -212,4 +210,4 @@ It shows ratings in courses in a table display, that can be filtered by competen
 
 It shows ratings in courses in a summarized table display for scale values, where competencies are grouped by parent competency,
 
-![Summary tab example](@@PLUGINFILE@@/report_lpmonitoring_summarytab.png?time=1675260027864)
+<img alt="image" src="https://github.com/user-attachments/assets/9e2776b1-12b3-4347-b1d1-7bbe2ab855f1" />
