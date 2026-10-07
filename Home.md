@@ -73,7 +73,7 @@ We can choose a particular student by typing his name in the user picker field i
 
 The details of the learning plan is divided into three blocks:
 
-![Global view of the learning plan](@@PLUGINFILE@@/report_lpmonitoringlearningplanglobal.PNG?time=1675259390701)
+<img alt="filter_by_student" src="https://github.com/user-attachments/assets/b9f591db-84ce-40df-8930-b9791d6ed3db" />
 
 ### 1.User navigation
 
@@ -83,7 +83,7 @@ This block contain the following informations:
 *   The user full name and a profile picture: link to the user profile page
 *   The navigation between users that belong to the selected template.
 
-![User navigation](@@PLUGINFILE@@/report_lpmonitoringusernavigation.PNG?time=1675259431153)
+<img alt="user_selection" src="https://github.com/user-attachments/assets/48fd3a99-f669-405b-aa71-49cef5089dd0" />
 
 ### 2.Learning plan competencies informations
 
@@ -105,7 +105,7 @@ This part has three blocks
 
 It display the number of courses linked to the competency and wherein the user is enrolled. Clicking on the number will trigger a popup containing the list of courses linked to the competency and if the competency was rated in this course or not.
 
-![Popup total number courses](@@PLUGINFILE@@/report_lpmonitoringplancompetencynbtotalcourse.PNG)
+<img alt="rating_2" src="https://github.com/user-attachments/assets/165e6375-1bb6-4fe6-8022-ce745faca9a7" />
 
 Also, this block displays the number of evidences of prior learning. You can have more details on the list of evidences by clicking on this number
 
@@ -162,11 +162,11 @@ To display the report, the user must select a learning plan and click on "Apply"
 *   Manages tags for learning plans
 *   Filter by tag
 
-![](@@PLUGINFILE@@/new-feature-tag.PNG)
+<img alt="image" src="https://github.com/user-attachments/assets/69479b7d-4b46-4cfc-948d-7f5a75c0afeb" />
 
-![](@@PLUGINFILE@@/tags-manager.PNG)
+<img alt="image" src="https://github.com/user-attachments/assets/236fbede-ca58-4cda-9316-7589223dd843" />
 
-![](@@PLUGINFILE@@/filter-tag.PNG)
+<img alt="image" src="https://github.com/user-attachments/assets/5558fa8d-5657-49d7-b1c4-d9a825ded3db" />
 
 ### Manage comments directly in the report page
 
@@ -198,7 +198,7 @@ We can also make a reset on single competency.
 
 This feature allows to rate competencies for all users learning plan of learning plan template.A scale value can be chosen for each competency. Note that rated students won't be impacted : to force ratings, tick "Force rating of users already rated" option. The ratings will take effect in the next passage of the CRON.
 
-![](@@PLUGINFILE@@/bulk.PNG)
+<img alt="image" src="https://github.com/user-attachments/assets/c1aa44c9-6637-46b8-9677-5028db5a8916" />
 
 ### Report tab
 
