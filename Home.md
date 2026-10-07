@@ -5,7 +5,6 @@ The main goal of this plugin is to facilitate the work of learning plan managers
 # Plugin configuration
 
 ## Role and permissions
---------------------
 
 This plugin can be used in system or category context. The user using this plugin in the category must have these permissions:
 
@@ -20,7 +19,6 @@ This plugin can be used in system or category context. The user using this plugi
 Note that planview is always set in user context level. Thus, we must assign a user to a cohort using `Site administration/Users/Permissions/Assign user roles to cohort` so he will have the "moodle/competency:planview" of every member of that specific cohort (must wait for the next cron execution to take effect).
 
 ## Color configuration
--------------------
 
 To fully benefit from the reports, a color must be associated to each value of the scale. To set the scale values colors, you must have "moodle/competency:competencymanage" permission. Here are the steps :
 
@@ -39,7 +37,6 @@ That's it, now the colors are set and ready to be used in the reports pages.
 In a category context or system context go on `Reports / - Monitoring of learning plans`
 
 ## Filter
-------
 
 Filtering helps us find a user's learning plan. Here are the steps:
 
@@ -73,7 +70,6 @@ We can choose a particular student by typing his name in the user picker field i
 <img alt="filter_by_student" src="https://github.com/user-attachments/assets/98e0e57e-80af-4b93-b461-ba45c53fae2b" />
 
 ## Learning plan detail
---------------------
 
 The details of the learning plan is divided into three blocks:
 
